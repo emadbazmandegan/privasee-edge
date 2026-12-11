@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="468" viewBox="0 0 1200 468" role="img" aria-labelledby="title desc">
+  <title id="title">PrivaSee hardware pipeline</title>
+  <desc id="desc">A camera frame and Parakeet transcript form one prompt for Qwen2-VL on Hailo-10H. Piper speaks the answer. All inference runs on the device.</desc>
+  <rect width="1200" height="468" rx="23" fill="#0e3041"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <g font-size="18" font-weight="bold" letter-spacing="2.4" fill="#9bdcd2">
+      <text x="50" y="57">01   CAPTURE</text>
+      <text x="372" y="57">02   PREPARE</text>
+      <text x="687" y="57">03   ANSWER</text>
+      <text x="981" y="57">04   SPEAK</text>
+    </g>
+    <g fill="#194455" stroke="#356072" stroke-width="2">
+      <rect x="42" y="93" rx="17" width="227" height="120"/>
+      <rect x="42" y="245" rx="17" width="227" height="120"/>
+      <rect x="358" y="93" rx="17" width="228" height="120"/>
+      <rect x="358" y="245" rx="17" width="228" height="120"/>
+    </g>
+    <g stroke="#8be4d0" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M68 141H75L80 133H94L99 141H106V167H68Z"/><circle cx="87" cy="154" r="8"/>
+      <rect x="80" y="282" width="14" height="29" rx="7"/>
+      <path d="M72 302A15 15 0 0 0 102 302M87 317V326M80 327H94"/>
+      <path d="M286 153H339M327 141L339 153L327 165M286 305H339M327 293L339 305L327 317"/>
+      <path d="M600 153H613Q629 153 629 169V289Q629 305 613 305H600M629 229H660M648 217L660 229L648 241"/>
+      <path d="M907 229H956M944 217L956 229L944 241"/>
+    </g>
+    <g fill="#ffffff" font-size="26" font-weight="bold">
+      <text x="128" y="147">Camera</text>
+      <text x="128" y="299">Mic</text>
+      <text x="385" y="147">Image</text>
+      <text x="385" y="299">Parakeet</text>
+    </g>
+    <g fill="#bddbe0" font-size="21">
+      <text x="128" y="178">One frame</text>
+      <text x="128" y="330">Question</text>
+      <text x="385" y="178">RGB pixels</text>
+      <text x="385" y="330">Speech to text</text>
+    </g>
+    <rect x="677" y="93" width="216" height="272" rx="17" fill="#a5ead8"/>
+    <rect x="973" y="93" width="185" height="272" rx="17" fill="#ffe1ba"/>
+    <g stroke="#0e3041" stroke-width="4.5" fill="none" stroke-linejoin="round" stroke-linecap="round">
+      <rect x="762" y="145" width="46" height="46" rx="6"/>
+      <rect x="777" y="160" width="16" height="16" rx="2"/>
+      <path d="M774 136V145M785 136V145M796 136V145M774 191V200M785 191V200M796 191V200M753 157H762M753 168H762M753 179H762M808 157H817M808 168H817M808 179H817"/>
+      <path d="M1033 159H1045L1065 143V193L1045 177H1033ZM1077 154Q1090 168 1077 182M1087 144Q1110 168 1087 192"/>
+    </g>
+    <g fill="#0e3041" text-anchor="middle">
+      <g font-size="29" font-weight="bold">
+        <text x="785" y="248">Qwen2-VL</text>
+        <text x="1065" y="248">Piper</text>
+      </g>
+      <g font-size="21">
+        <text x="785" y="281">2B Instruct</text><text x="785" y="314">Hailo-10H</text>
+        <text x="1065" y="281">Text to speech</text><text x="1065" y="314">Speaker</text>
+      </g>
+    </g>
+    <path stroke="#396070" stroke-width="2" d="M43 397H1157"/>
+    <text fill="#bddbe0" font-size="22" x="45" y="439">Raspberry Pi 5  ·  Local inference  ·  No cloud API required</text>
+  </g>
+</svg>

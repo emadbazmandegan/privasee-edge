@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="338" viewBox="0 0 1200 338" role="img" aria-labelledby="title desc">
+  <title id="title">PrivaSee</title>
+  <desc id="desc">Offline visual question answering on Raspberry Pi 5 and Hailo-10H. A lighthouse shines across a harbour at sunset.</desc>
+  <defs>
+    <clipPath id="frame"><rect width="1200" height="338" rx="25"/></clipPath>
+    <linearGradient id="fade">
+      <stop stop-color="#0e3041"/><stop offset=".44" stop-color="#0e3041"/>
+      <stop offset=".48" stop-color="#0e3041" stop-opacity=".90"/>
+      <stop offset=".63" stop-color="#0e3041" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="#0e3041" d="M0 0H1200V338H0Z"/>
+    <g transform="translate(528 -18) scale(.7)">
+  <defs>
+    <linearGradient id="sky" x2="0%" y2="100%">
+      <stop stop-color="#307284"/><stop offset=".42" stop-color="#92c6bc"/>
+      <stop offset=".74" stop-color="#ffda9e"/><stop offset="1" stop-color="#ff9f75"/>
+    </linearGradient>
+    <linearGradient id="sea" x2="0%" y2="100%">
+      <stop stop-color="#66b3ad"/><stop offset="1" stop-color="#125167"/>
+    </linearGradient>
+    <linearGradient id="beam">
+      <stop stop-color="#ffeda0" stop-opacity="0"/><stop offset="1" stop-color="#fff2ab" stop-opacity=".82"/>
+    </linearGradient>
+    <path id="fir" d="M0-85L-12-49H-7L-19-25H-12L-24 0H24L12-25H19L7-49H12Z"/>
+    <path id="gull" d="M0 0Q10-2 16 6Q22-6 34-7Q24-4 17 11Q10 2 0 0" fill="#14384b"/>
+  </defs>
+  <path fill="url(#sky)" d="M0 0H960V360H0Z"/>
+  <circle cx="327" cy="243" r="109" fill="#fff5ce" opacity=".16"/>
+  <circle cx="327" cy="243" r="87" fill="#fff5ce" opacity=".34"/>
+  <circle cx="327" cy="243" r="72" fill="#ffefb5"/>
+  <g fill="#ffedc8" opacity=".62">
+    <path d="M-20 188H118q45 0 62 8h91l25 8H-20ZM390 228h74l19 6h-124ZM716 82h86l22-9h86l20 12h39v7H696Z"/>
+    <path d="M64 96H206l-21-8h-52l-18-8H23L0 96ZM449 149h134l-36-7h-52Z"/>
+  </g>
+  <path fill="#669499" d="M0 226L70 241L146 227L176 241L248 267L265 280L322 299L361 287L396 289L465 258L513 266L565 257L610 233L701 217L795 271L960 210V356H0Z"/>
+  <path fill="#397587" d="M0 239L79 259L114 279L174 282L194 304L288 329H361L389 311L425 314L496 286L564 284L673 249L960 274V355H0Z"/>
+  <path fill="#225467" d="M0 275L84 301L122 322L182 323L262 349H0ZM387 351L466 324L501 329L552 310L610 333V357Z"/>
+  <path fill="url(#sea)" d="M0 348H960V540H0Z"/>
+  <g fill="none" stroke-linecap="round">
+    <path stroke="#ffdfa8" stroke-width="5" d="M256 352h135m-95 10h87m-100 11h48m-69 8h106m-51 10h53m-93 9h37m-11 8h96m-123 15h52m4 10h33m-61 11h46m-96 25h57"/>
+    <path stroke="#a1dbcb" stroke-width="3" d="M0 358h148m12 1h44m-133 16h82m-150 30h59m351-45h43m-44 24h145m-89 15h159m-192 21h37m-271 17h42m236 2h192m-286 23h59m-380 3h71m95 30h110m-60 16h70m-420-26h116m359 21h103"/>
+  </g>
+  <path fill="url(#beam)" d="M80 23L689 125V142L80 195Z"/>
+  <use href="#gull" transform="translate(441 97) rotate(9) scale(1.1)"/>
+  <use href="#gull" transform="translate(499 69) scale(.82)"/>
+  <use href="#gull" transform="translate(536 100) rotate(12) scale(.58)"/>
+  <g transform="translate(689 100)">
+    <path fill="#fff4d5" d="M-21 57H21L45 225H-45Z"/>
+    <path fill="#ee684c" d="M-26 90H26L31 125H-31ZM-35 156H35L40 190H-40Z"/>
+    <path fill="#134353" opacity=".28" d="M5 57H21L45 225H10Z"/>
+    <path fill="#12394a" d="M-31 45H31V54L21 62H-21L-31 54ZM-24 45V10H24V45ZM-32 11L-8-3L0-15L8-3L32 11ZM-9 223V204A9 9 0 0 1 9 204V223M-4 74h8v12h-8zm0 60h8v13h-8Z"/>
+    <path fill="#ffeb93" d="M-19 16H19V37H-19Z"/>
+    <path stroke="#153e49" stroke-width="3" fill="none" d="M-8 14v25m16 0V14M-36 49V36H36V49M0-11V-29"/>
+    <circle r="4" cy="-29" fill="#f97552"/>
+  </g>
+  <g fill="#184554">
+    <use href="#fir" transform="translate(821 303) scale(1.37)"/>
+    <use href="#fir" transform="translate(862 308) scale(.94)"/>
+    <use href="#fir" transform="translate(917 284) scale(1.65)"/>
+    <use href="#fir" transform="translate(961 286) scale(1.16)"/>
+    <use href="#fir" transform="translate(564 327) scale(.7)"/>
+  </g>
+  <path fill="#ffe2b0" d="M739 321V280L766 258L792 280V321Z"/>
+  <path fill="#cd5143" d="M729 284L765 252L802 284H789L765 264L740 284Z"/>
+  <path fill="#184554" d="M757 292H772V319H757Z"/>
+  <path fill="#206164" d="M474 359L538 329L606 315L633 300L701 301L765 314L823 278L873 294L960 253V368Z"/>
+  <path fill="#102e41" d="M449 370L506 345L576 344L639 318L695 320L764 336L827 293L866 303L960 267V433L834 420L779 391L640 390L582 370Z"/>
+  <path fill="#245064" d="M555 359L644 323L688 325L650 335L633 373ZM741 384L817 316L887 303L832 339L813 379ZM895 361L944 307L923 363Z"/>
+  <g transform="translate(190 389)">
+    <path fill="#fff2d9" d="M0-76V0H-49Z"/><path fill="#ffc780" d="M6-65L40-3H6Z"/>
+    <path fill="#112f40" d="M0-84H5V5H50L38 18H-40L-54 5H0Z"/>
+    <path fill="#fc8e5e" d="M5-83L28-76L5-69Z"/>
+    <path fill="#91c9ba" d="M-84 22H56L22 26H-69Z"/>
+  </g>
+  <path fill="#0e3041" d="M0 439L56 459L102 452L171 497L264 515L339 540H0ZM461 540L558 494L610 498L663 468L711 467L799 433L839 439L960 391V540Z"/>
+  <g fill="#0e3041">
+    <use href="#fir" transform="translate(24 465) scale(1.76)"/>
+    <use href="#fir" transform="translate(69 465) scale(.93)"/>
+    <use href="#fir" transform="translate(887 454) scale(1.45)"/>
+    <use href="#fir" transform="translate(942 461) scale(2.3)"/>
+    <use href="#fir" transform="translate(832 457) scale(.84)"/>
+  </g>
+
+    </g>
+    <rect width="1200" height="338" fill="url(#fade)"/>
+    <g transform="translate(63 53) scale(1.52)" color="#83e6ca"><g fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3 32Q32-10 61 32Q32 74 3 32Z"/>
+      <path d="M22 29V35M32 20V44M42 26V38"/>
+    </g></g>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="179" y="133" fill="#fff8ec" font-weight="700" font-size="92" letter-spacing="-4">Priva<tspan fill="#83e6ca">See</tspan></text>
+      <text x="69" y="204" fill="#ffffff" font-size="33">Offline visual question answering</text>
+      <g fill="#acd4d6" font-size="22" font-weight="bold" letter-spacing="1.6">
+        <text x="70" y="267">RASPBERRY PI 5</text>
+        <circle cx="307" cy="259" r="4.5" fill="#ffac7a"/>
+        <text x="332" y="267">HAILO-10H</text>
+      </g>
+    </g>
+  </g>
+</svg>

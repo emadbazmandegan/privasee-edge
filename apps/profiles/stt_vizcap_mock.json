@@ -1,0 +1,14 @@
+{
+  "description": "STT->VizCap mock scaffold; append --stt-audio and --stt-photo paths when running.",
+  "args": [
+    "--mode",
+    "simulate",
+    "--smart-only",
+    "--tts-backend",
+    "stdout",
+    "--stt-backend",
+    "mock",
+    "--stt-vizcap",
+    "--stt-only"
+  ]
+}

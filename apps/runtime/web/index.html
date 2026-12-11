@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>PrivaSee · Scene explorer</title>
+  <link rel="stylesheet" href="/assets/style.css">
+  <script defer src="/assets/app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <div class="brand">
+        <svg width="46" height="46" viewBox="0 0 64 64" aria-hidden="true" fill="none"
+             stroke="currentColor" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M3 32Q32-10 61 32Q32 74 3 32Z"/><path d="M22 29V35M32 20V44M42 26V38"/>
+        </svg>
+        PrivaSee
+      </div>
+      <span id="status" role="status">Connecting…</span>
+    </div>
+  </header>
+  <main class="wrap">
+    <p class="kicker" id="mode">Local session</p>
+    <h1>Explore a scene</h1>
+    <p id="intro">Checking the local runtime…</p>
+    <noscript>Enable JavaScript for this interface or run the terminal demo.</noscript>
+    <div class="workspace">
+      <form id="cycle">
+        <fieldset id="controls" disabled>
+          <legend>Scene input</legend>
+          <div class="view">
+            <img id="preview" alt="Selected scene" hidden>
+            <p id="placeholder">Choose an image to preview it here.</p>
+          </div>
+          <div class="settings">
+            <label id="sourceLabel">Source<select id="source" name="source_mode"></select></label>
+            <label id="exampleLabel" hidden>Scene<select id="example" name="demo_image"></select></label>
+            <label id="uploadLabel" hidden>Local image<input id="upload" name="image" type="file" accept="image/png,image/jpeg,image/webp,image/bmp"></label>
+          </div>
+          <details id="options" hidden>
+            <summary>Model options</summary>
+            <label>Backend
+              <select id="backend" name="backend_mode">
+                <option value="privasee">PrivaSee</option>
+                <option value="experiment1">Benchmark policy</option>
+              </select>
+            </label>
+            <label id="policyLabel" hidden>Strategy
+              <select name="experiment1_policy">
+                <option value="A">A · Direct</option><option value="B">B · YOLO objects</option>
+                <option value="C">C · OCR text</option><option value="D">D · SigLIP2 cues</option>
+              </select>
+            </label>
+            <div id="debug">
+              <label><input type="checkbox" id="raw" name="bypass_uncertain"> Show raw output before fallback</label>
+              <label id="temperatureLabel" hidden>Temperature<input name="debug_temperature" type="number" min="0" max="2" step="0.05" value="0.1"></label>
+              <div id="hints" hidden>
+                <label><input type="checkbox" id="yolo" name="vizcap_use_yolo"> Include detected objects</label>
+                <label><input type="checkbox" id="ocr" name="vizcap_use_ocr"> Include detected text</label>
+              </div>
+            </div>
+          </details>
+          <button id="run" type="submit"><span id="action">Run demo</span><span aria-hidden="true">→</span></button>
+        </fieldset>
+      </form>
+      <section class="results" aria-label="Results">
+        <div class="output">
+          <h2>Question</h2>
+          <p id="question">Waiting for input…</p>
+          <div class="line"></div>
+          <h2 id="heading">Answer</h2>
+          <p id="answer" aria-live="polite" aria-atomic="true">Run a cycle to see the result.</p>
+        </div>
+        <div class="timings">
+          <div class="row"><h2>Cycle time</h2><strong id="total">—</strong></div>
+          <dl id="stages"></dl>
+          <details id="diagnostics" hidden>
+            <summary>View prompt and timings</summary>
+            <pre id="details"></pre>
+          </details>
+        </div>
+      </section>
+    </div>
+    <p role="alert" id="error" hidden></p>
+    <footer>Local preview · The server holds the last image in memory until the next cycle or shutdown.</footer>
+  </main>
+</body>
+</html>

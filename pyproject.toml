@@ -1,0 +1,17 @@
+[tool.pytest.ini_options]
+testpaths = ["orchestration/tests", "tests"]
+addopts = "-ra"
+
+[tool.ruff]
+target-version = "py311"
+line-length = 105
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]
+
+[tool.ruff.lint.per-file-ignores]
+# Executable scripts add the project or system packages to the path before imports.
+"apps/runtime/*.py" = ["E402"]
+"orchestration/pipeline/main.py" = ["E402"]
+"benchmarks/vizwiz/*.py" = ["E402"]
+"vision/tools/vizwiz_optimized_caption.py" = ["E402"]

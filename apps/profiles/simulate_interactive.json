@@ -1,0 +1,12 @@
+{
+  "description": "Simulation mode with interactive command input and Piper voice.",
+  "args": [
+    "--mode",
+    "simulate",
+    "--interactive",
+    "--tts-backend",
+    "piper",
+    "--tts-voice",
+    "amy-low"
+  ]
+}

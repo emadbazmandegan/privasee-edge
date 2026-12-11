@@ -1,0 +1,13 @@
+{
+  "description": "Quick simulation smoke test with stdout TTS.",
+  "args": [
+    "--mode",
+    "simulate",
+    "--tts-backend",
+    "stdout",
+    "--duration",
+    "2",
+    "--command",
+    "describe the scene"
+  ]
+}

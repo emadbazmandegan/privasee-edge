@@ -1,0 +1,6 @@
+# CPU simulation and the local web UI. Hardware dependencies are optional.
+fastapi>=0.168,<1
+numpy>=1.26,<3
+opencv-python-headless>=4.9,<5
+python-multipart>=0.0.18,<1
+uvicorn>=0.31,<1

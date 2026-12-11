@@ -1,0 +1,55 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    name: Python ${{ matrix.python }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ matrix.python }}
+          cache: pip
+          cache-dependency-path: requirements*.txt
+      - name: Replay archived scores with the standard library
+        run: python -S benchmarks/vizwiz/replay.py
+      - name: Install dependencies
+        run: |
+          python -m pip install -r requirements-dev.txt
+          python -m pip check
+      - name: Check code and formatting
+        run: |
+          python -m ruff check .
+          python -m ruff format --check .
+          node --check apps/runtime/web/app.js
+      - name: Run tests
+        run: python -m pytest -q
+      - name: Run the headless demo
+        run: ./apps/privasee demo
+      - name: Verify optional benchmark tools
+        if: matrix.python == '3.12'
+        run: |
+          python -m pip install -r requirements-benchmark.txt
+          python benchmarks/vizwiz/select_vizwiz_val_sample.py --help
+          python benchmarks/vizwiz/vizwiz_official_bench.py --help
+          python benchmarks/vizwiz/run_policy_repeats.py --help
+          python benchmarks/vizwiz/aggregate_policy_repeats.py --help
